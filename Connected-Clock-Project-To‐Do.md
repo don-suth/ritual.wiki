@@ -23,3 +23,4 @@ To-Do:
 - A button should be added to "acknowledge" notifications. This should remove them from the screen and/or ping the sender that it was acknowledged.
 - Some sort of stand for the clock should be made.
 - Power and network access should be investigated.
+- Some sort of sound/chime when a notification appears.
