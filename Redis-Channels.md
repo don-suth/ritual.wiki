@@ -12,4 +12,4 @@ This page lists keys and channels used by various parts of the infrastructure.
 
 `telepathy:json` (PUBSUB channel) - Telepathy is the service that forwards messages to and from phantasm. Telepathy will re-send JSON sent to this channel to Phantasm.
 
-`lich:linked_accounts` (HASH) - A dictionary like object, updated by Phylactery. Keys are Discord UIDs, values are display names for Phantasm.
+`lich:linked_accounts` (HASH) - A dictionary like object, updated by Phylactery. Keys are Discord UIDs, values are display names for Phantasm. If Lich receives a request to transmit something to Phantasm, it checks this for the Discord user's UID. If it gets a return value, then it's a valid link, and the return value is the display name to be shown on Phantasm. If there's no return value, then the user hasn't linked their account or doesn't qualify in some other way.
