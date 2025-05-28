@@ -11,3 +11,5 @@ This page lists keys and channels used by various parts of the infrastructure.
 `discord:{minutes|news|operations|door}:ping` (PUBSUB channel) - Will receive messages from other services, which Lich will forward to the various channels of the same type (stored in the set above).
 
 `telepathy:json` (PUBSUB channel) - Telepathy is the service that forwards messages to and from phantasm. Telepathy will re-send JSON sent to this channel to Phantasm.
+
+`lich:linked_accounts` (HASH) - A dictionary like object, updated by Phylactery. Keys are Discord UIDs, values are display names for Phantasm.
