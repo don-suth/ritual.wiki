@@ -4,6 +4,10 @@ This page lists keys and channels used by various parts of the infrastructure.
 
 `door:status` (KEY) - Contains either "OPEN" or "CLOSED", which is the status of the Unigames clubroom door.
 
+`door:timestamp` (KEY) - Contains the unix timestamp (UTC) of the last time the door was opened or closed.
+
+`door:display_name` (KEY) - Contains the display name of the member that last opened or closed the door.
+
 `door:updates` (PUBSUB channel) - Will receive "OPEN" or "CLOSED" whenever `door:status` is updated.
 
 `door:stream` (STREAM) - Logs Door events; anything that changes the status of the door will add an entry to this stream, with the following key-value pairs:
